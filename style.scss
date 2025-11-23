@@ -1,0 +1,533 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  height: 15vh;
+  align-items: flex-start;
+  align-items: flex-end;
+  align-items:center;
+}
+
+.caixaLogo {
+  display: flex;
+  justify-content: space-evenly;
+  width: 9%;
+  align-items: center;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+nav {
+  display: flex;
+  justify-content: space-evenly;
+  width: 40%;
+  align-items: center;
+}
+
+a {
+  text-decoration: none;
+  font-size: 1.5rem;
+  color: #4b5563;
+}
+
+.btnVerdeHeader {
+  background-color: #21c05c;
+  color: #ffffff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 18px;
+  border-radius: 6px;
+}
+
+.primeiraSection {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 60vh;
+}
+.primeiraSection section {
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+.primeiraSection section h2 {
+  font-size: 3.75rem;
+  font-weight: 700px;
+  width: 50%;
+  font-family: Arial, Helvetica, sans-serif;
+ display: block;
+ width: 70%;
+}
+.primeiraSection section p {
+  font-size: 1.25rem;
+  width: 55%;
+}
+
+.boxBtnsPrimeiraSection {
+  width: 50%;
+  display: flex;
+  justify-content: space-around;
+}
+.boxBtnsPrimeiraSection button {
+  cursor: pointer;
+  padding: 10px 30px;
+  
+}
+.btnVerde img{
+  width: 20px;
+}
+.btnBranco img{
+  width: 20px;
+}
+.btnVerde {
+  background-color: #16A34A;
+  color: white;
+  font-size: 15px;
+  padding: 10px 20px;
+}
+.btnBranco{
+background-color: white;
+color: #2563EB;
+font-size: 15px;
+padding: 10px 20px;
+
+}
+
+.dadosNumericos {
+  background-color: #f3f5f8;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  align-items: center;
+  height: 20vh;
+}
+.dadosNumericos div {
+ // border: solid;
+  width: 15%;
+  height: 15vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  background-color:#F3F5F8;
+  min-width: 75vh;
+  }
+  
+.dadosNumericos div h2 {
+  color: #16A34A;
+}
+.ComoFunciona{
+  text-align: center;
+  padding-top: 40px;
+}
+.ComoFunciona h3{
+ font-size:36px;
+ font-weight: 800;
+ color: #1F2937;
+}
+.ComoFunciona p{
+  font-family: Ariel;
+  font-size: 20px;
+  margin-top: 1.2rem;
+  margin-left: 10%;
+}
+.ComoFunciona p {
+ margin-top: 10px;
+    font-size: 18px;
+    color: #4B5563;
+}
+/* CONTAINER DAS DUAS COLUNAS*/
+
+.doaradquirir{
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap:80px;
+ padding: 60px 0;
+  background-color: #F3F5F8;
+  
+}
+/* CADA ITEM (DOADORES/ ADQUIRENTES) */
+
+.item1 {
+  display: flex;
+  align-items: flex-start;
+  width: 450px;
+  gap: 20PX;
+}
+  /* ÍCONES */
+
+.item1 img{
+  width: 45px;
+  height: auto;  
+}
+
+/* TÍTULOS COLORIDOS */
+
+.texto h4{
+  //color:#16A34A;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.doador{
+   color: #059669; 
+    font-size: 26px;
+  font-weight: 700;
+}
+
+.adquirente {
+    color: #2563EB; 
+  font-size: 26px;
+   font-weight: 700;
+}
+
+/* TEXTO */
+
+.sub {
+    margin-top: 5px;
+    color: #4B5563;
+    font-size: 16px;
+}
+
+
+
+.texto p{
+  color: #4b5563;
+ margin-bottom: 10px;
+}
+.texto ul li{
+  font-size: 16px;
+  color: #1F2937;
+  margin-bottom: 6px;
+ 
+}
+
+
+.item1 {
+  display:flex
+}
+
+.item1 p{
+ color: black
+}
+
+.item1 img{
+  width: 24px;
+  height: 25px;
+  background-color: white;
+ color: #2563EB;
+ font-size: 15px;
+
+
+}
+
+.produtosDisponiveis {
+  background-color: rgb(203, 244, 230);
+ height: 85vh;
+ display:flex;
+//justify-content:space-evenly;
+ //justify-content:space-between;
+  justify-content: space-around;
+ //align-items: flex-end;
+// align-items: flex-start;
+ align-items: center;
+ text-align: center;
+ padding: 40px 0;
+ flex-direction: column;
+}
+h5{
+  font-size: 40px;
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  font-weight: 700;
+  color:#1F2937;
+  
+}
+.subtitulo{
+  color: #4B5563;
+  //height: 50%;
+  font-size: 25px;
+ // line-height: 150%;
+  margin-bottom: 30px;
+}
+
+
+.produtosDisponiveis article {
+ width: 22%;
+ //height:60vh;
+ //margin-left: center;
+display:flex;
+flex-direction: column;
+ //direction: column;
+ justify-content: space-between;
+ align-items: center;
+ background: white;
+ border: 2px solid #16a34a;
+ border-radius: 10px;
+ padding-bottom: 20px;
+}
+.cards{
+    display: flex;
+  justify-content: center;
+  gap: 30px;   /* espaço entre os cards */
+  width: 100%;
+  margin-top: 20px;
+}
+
+.produtosDisponiveis article img {
+ width: 100%;
+  height: 30vh;
+  object-fit: cover;
+  border-bottom: 1px solid #ccc;
+  //margin-left: 20%;
+ // right: 100%;
+ //border: solid;
+}
+.produtosDisponiveis article button {
+  width: 60%;
+  height: 10vh;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-weight: 900;
+  border-radius: 10px;
+  font-size: 1.2rem;
+}/*# source MappingURL=style.css.map */
+
+
+.depoimentos {
+  text-align: center;
+  padding: 50px 0;
+}
+
+.depoimentos h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1F2937;
+}
+
+.depoimentos .subtitulo {
+  color: #4B5563;
+  margin-bottom: 40px;
+}
+
+.cardsDepoimentos {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.cardsDepoimentos article {
+  width: 22%;
+  padding: 20px;
+  background: white;
+  border: 2px solid #16a34a;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.estrelas {
+  font-size: 20px;
+  color: gold;
+  margin-bottom: 10px;
+}
+
+.cardsDepoimentos article p {
+  font-size: 14px;
+  color: #1F2937;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.cardsDepoimentos article h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.cardsDepoimentos article span {
+  color: #4B5563;
+  font-size: 12px;
+}
+.cta {
+  background: #F3F4F6;
+  padding: 60px 0;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.cta h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1F2937;
+}
+
+.cta p {
+  font-size: 18px;
+  color: #4B5563;
+  margin: 20px 0 40px;
+  line-height: 1.5;
+}
+
+.botoes {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.verde {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.branco {
+  background: white;
+  color: #1F2937;
+  border: 1px solid #1F2937;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.footer {
+    background: #0f1b2b;
+    width: 100%;
+    color: #dcdcdc;
+    padding: 50px 20px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 80px;
+}
+
+.footer-col h3 {
+    font-size: 18px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.footer-col p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.social-icons img {
+    width: 25px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 25px;
+    font-size: 13px;
+    color: #c7c7c7;
+    border-top: 1px solid #2c3a4a;
+    margin-top: 40px;
+}
+
+.coracao {
+    color: #2ecc71;
+    font-size: 16px;
+}
+
+@media (max-width: 500px) {
+  header {
+    display: flex;
+    flex-direction: column;
+    height: 20vh;
+  }
+  .caixaLogo {
+    border: solid;
+    width: 70%;
+  }
+  nav {
+    border: solid;
+    width: 100%;
+  }
+  nav a {
+    font-size: 0.8rem;
+  }
+  nav .btnVerdeHeader {
+    font-size: 0.8rem;
+  }
+  .primeiraSection {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    height: 80vh;
+  }
+  .primeiraSection section {
+    height: 70vh;
+  }
+  .primeiraSection section h2 {
+    font-size: 1.5rem;
+    width: 100%;
+  }
+  .primeiraSection section p {
+    width: 100%;
+  }
+  .primeiraSection .boxBtnsPrimeiraSection {
+    width: 100%;
+  }
+  .primeiraSection .boxBtnsPrimeiraSection button {
+    padding: 20px 30px;
+  }
+  .primeiraSection img {
+    width: 50%;
+  }
+  .dadosNumericos {
+    height: 25vh;
+  }
+  .dadosNumericos div {
+    width: 30%;
+  }
+  .dadosNumericos div h2 {
+    font-size: 1.8rem;
+  }
+  .dadosNumericos div p {
+    font-size: 1rem;
+  }
+  .produtosDisponiveis {
+    display: flex;
+    flex-direction: column;
+  }
+
+  
+  .produtosDisponiveis article {
+    width: 80%;
+    text-align: center;
+  }
+  .produtosDisponiveis article button {
+    font-size: 1rem;
+    width: 70%;
+    font-weight: 400;
+  }
+}/*# sourceMappingURL=style.css.map */
